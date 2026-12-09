@@ -1072,3 +1072,29 @@ if __name__ == "__main__":
     repo_footer()
     tictactoe()
     runner()
+
+
+def ai_nexus_card():
+    """Animated, GitHub-compatible AI Nexus Labs repository card."""
+    svg = '''<svg xmlns="http://www.w3.org/2000/svg" width="480" height="214" viewBox="0 0 480 214" role="img" aria-label="AI Nexus Labs animated project card">
+  <defs>
+    <linearGradient id="anbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1228"/><stop offset="1" stop-color="#071426"/></linearGradient>
+    <linearGradient id="anline" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7f00ff"/><stop offset=".5" stop-color="#00d4ff"/><stop offset="1" stop-color="#f4c542"/></linearGradient>
+  </defs>
+  <rect width="480" height="214" rx="18" fill="url(#anbg)"/>
+  <rect x="2" y="2" width="476" height="210" rx="16" fill="none" stroke="url(#anline)" stroke-width="2"/>
+  <path d="M305 54 L373 32 L436 72 L384 134 L445 179 M305 54 L352 113 L384 134 M352 113 L445 179" fill="none" stroke="#00d4ff" stroke-opacity=".24" stroke-width="1.5"/>
+  <path d="M305 54 L373 32 L436 72 L384 134 L445 179" fill="none" stroke="#00d4ff" stroke-width="2" stroke-dasharray="8 100"><animate attributeName="stroke-dashoffset" from="110" to="0" dur="4s" repeatCount="indefinite"/></path>
+  <g fill="#7f00ff" stroke="#00d4ff" stroke-width="1.5"><circle cx="305" cy="54" r="6"/><circle cx="373" cy="32" r="7"/><circle cx="436" cy="72" r="7"/><circle cx="352" cy="113" r="8"/><circle cx="384" cy="134" r="7"/><circle cx="445" cy="179" r="6"/></g>
+  <circle cx="352" cy="113" r="17" fill="none" stroke="#00d4ff" opacity=".55"><animate attributeName="r" values="12;26;12" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3.2s" repeatCount="indefinite"/></circle>
+  <text x="24" y="41" fill="#00d4ff" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">AI SYSTEMS / WEB</text>
+  <text x="24" y="83" fill="#ffffff" font-family="Arial, sans-serif" font-size="27" font-weight="bold">AI NEXUS LABS</text>
+  <text x="24" y="111" fill="#b8c8e5" font-family="Arial, sans-serif" font-size="14">From idea to deployment</text>
+  <text x="24" y="142" fill="#a78bfa" font-family="Arial, sans-serif" font-size="12">Next.js • TypeScript • Motion</text>
+  <rect x="24" y="159" rx="12" width="129" height="28" fill="#7f00ff" fill-opacity=".25" stroke="#7f00ff"/>
+  <text x="38" y="178" fill="#ffffff" font-family="Arial, sans-serif" font-size="12">EXPLORE PROJECT</text>
+  <circle cx="173" cy="173" r="3" fill="#00d4ff"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+</svg>'''
+    write("repo-ainexus.svg", svg)
+
+ai_nexus_card()

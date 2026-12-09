@@ -163,6 +163,26 @@
 
 ---
 
+
+<!-- AI EXPERIENCE HUB: CSS-free animated SVG cards, supported by GitHub README rendering -->
+## ✨ AI Experience Hub
+
+<p align="center"><i>Explore intelligent systems from agent reasoning to deployment. Select a project to view its implementation, limitations, and documentation.</i></p>
+
+<p align="center">
+  <a href="https://github.com/Neelimapasala/AI-NEXUS-LABS"><img src="https://raw.githubusercontent.com/Neelimapasala/Neelimapasala/output/repo-ainexus.svg" width="49%" alt="AI Nexus Labs — animated neural-system showcase"/></a>
+  <a href="https://github.com/Neelimapasala/AI-Bug-Detection-Agent"><img src="https://raw.githubusercontent.com/Neelimapasala/Neelimapasala/output/repo-bugagent.svg" width="49%" alt="AI Bug Detection Agent — animated repository project card"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Neelimapasala/DecisionTwin-AI-_Agentic-AI"><img src="https://img.shields.io/badge/Explore-Agentic%20AI%20Systems-9b5cff?style=for-the-badge&logo=github&logoColor=white" alt="Explore agentic AI systems"/></a>
+  <a href="https://github.com/Neelimapasala/backend_Rag_Chatbot"><img src="https://img.shields.io/badge/Explore-RAG%20Applications-00d4ff?style=for-the-badge&logo=github&logoColor=white" alt="Explore RAG applications"/></a>
+</p>
+
+> **Inside the projects:** architecture, model or agent workflows, UI demos where available, and reproducible setup details. Animated cards illustrate the concepts; they do not represent live model inference.
+
+---
+
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="34" align="center"/> AI Arcade
 
 <p align="center"><i>Classic AI algorithms in action: game-tree search, reinforcement learning and path-finding agents.</i></p>
